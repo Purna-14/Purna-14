@@ -29,7 +29,7 @@
 ---
 
 ### 💫 About Me
-I'm a **Java Backend Developer** with 4 years of experience in designing, building, and deploying scalable backend systems in the **finance** and **insurance** domains.  
+I'm a **Java Backend Developer** with 5+ years of experience in designing, building, and deploying scalable backend systems in the **finance** and **insurance** domains.  
 I specialize in **Spring Boot**, **Microservices**, **AWS**, and **DevOps automation**, with a passion for building performant, secure, and production-grade systems.  
 
 - 💻 Experienced in REST API development and microservices architecture  
